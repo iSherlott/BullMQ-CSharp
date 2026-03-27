@@ -1,0 +1,23 @@
+# Build artifacts
+bin/
+obj/
+
+# VS / tooling
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# Test results
+TestResults/
+
+# Secrets / local environment
+.env
+.env.*
+
+# Local appsettings overrides (may contain secrets)
+**/appsettings.local.json
+
+# Optional: local launch settings (uncomment if you want to keep local-only)
+# **/Properties/launchSettings.json

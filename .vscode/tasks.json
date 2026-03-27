@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "dotnet test (Release)",
+      "type": "shell",
+      "command": "dotnet",
+      "args": ["test", "-c", "Release"],
+      "problemMatcher": [
+        "$msCompile",
+        {
+          "owner": "xunit",
+          "fileLocation": ["absolute"],
+          "pattern": [
+            {
+              "regexp": "^(.*)\\((\\d+)\\): error TESTERROR:.*$",
+              "file": 1,
+              "line": 2,
+              "severity": "error",
+              "message": 0
+            }
+          ]
+        }
+      ],
+      "group": "test"
+    }
+  ]
+}
